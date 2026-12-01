@@ -27,7 +27,7 @@ Details of the research and the design decisions: [docs/RESEARCH.md](docs/RESEAR
 ## Running
 
 Download one of the release zips from Fotodit's page, https://fotodit.artapa.com, or from
-[the latest release on GitHub](https://github.com/artapadev/Fotodit/releases/latest), and unpack it; no
+[the latest release on GitHub](https://github.com/artapa-labs/Fotodit/releases/latest), and unpack it; no
 installation is needed:
 
 * `Fotodit-<version>-windows-x64.zip` (recommended): double-click `Fotodit\Fotodit.exe`. You can move the
